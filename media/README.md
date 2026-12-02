@@ -1,6 +1,6 @@
 # README media
 
-`application.gif` shows the complete scripted application illustration from the interactive project page: carry a part through the doorway, place it on the receiving pad, and withdraw the arm. It is an illustration of component reuse, not a recorded evaluation.
+`application.gif` shows the scripted application illustration from the interactive project page. The robot carries a coupling around two safety bollards, passes through the doorway, aligns and releases the coupling on the factory fixture, and backs away. `application-poster.png` is a still from the same sequence.
 
 Robot and scene asset attribution is retained in the [application scene notice](../docs/assets/application-scene/NOTICE.txt).
 

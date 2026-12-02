@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://nebulis-lab.com/UniGeom/#application">
-    <img src="media/application.gif" width="960" alt="Application illustration: a quadruped carries a part from a bright workspace through a doorway and places it in a factory." />
+    <img src="media/application.gif" width="960" alt="A quadruped carries a coupling around two safety bollards, passes through a doorway, places the coupling on a factory fixture, and backs away." />
   </a>
   <br />
   <sub>Scripted application illustration.</sub>
